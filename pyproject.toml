@@ -1,9 +1,0 @@
-[project]
-name = "crisenta"
-version = "0.1.0"
-requires-python = ">=3.14"
-dependencies = [
-    "fastapi>=0.168.1",
-    "google-genai>=3.9.0",
-    "uvicorn[standard]>=0.57.0",
-]
